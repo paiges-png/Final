@@ -1,0 +1,1 @@
+My web page is just to show and explain my faviorte Places I have traveled to, why, and whom with, I also crated a page on travel tips and what you should bring. and just a home page that introduces me and talks about my faviorate trip!

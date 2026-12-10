@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Bucket List</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="javascript.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Travel Bucket List</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="destinations.html">Destinations</a>
+            <a href="travel-tips.html">Travel Tips</a>
+            <a href="BucketList.html">Bucket List</a>
+            <a href="budget.html">Create Your Budget</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-intro">
+            <h2> Where Do You Hope To Go?</h2>
+            <p> 
+            This page is here for you to create your bucket list of places you are going or hope to go to so you never froget an idea!
+            </p>
+            <img src="IMG_9550.jpeg" width="500" height="500">
+        </section>
+
+    <section class="planner-panel"> 
+        <h2> Destination!</h2>
+
+        <form id="bucket-list-form">
+            <label for="destination">Destination:</label>
+            <input type="text" id="destination" name="destination" required>
+
+            <label>
+                What Kind of trip?
+
+                <select id="destination-category" required>
+                    <option value="">Select The Most Fitting</option>
+                    <option value="beach">Beach</option>
+                    <option value="mountain">Mountain</option>
+                    <option value="city">City</option>  
+                    <option value="cultural">Cultural</option>  
+                    <option Value="Country">Country</option>
+                    <option Value="Group Trip">Group Trip</option>
+                    <option Value="Solo Adventure">Solo Adventure</option>
+                    <option Value="Mutiple Places">Multiple Places</option>
+                    <option Value="Food">Food</option>
+                    <option Value="Other/Why not!">Other/Why not!</option>
+                </select>
+            </label>
+
+            <label>
+                What Would you Like to do While there?
+               
+                <textarea id="destination-notes"></textarea>
+            </label>
+
+            <button type="submit">Add to Your Bucket List</button>
+
+            <p id="bucket-feedback"></p>
+
+        </form>
+    </section>
+
+    <section>
+        <h2> Your Bucket List</h2>
+        <p id="bucket-summary">
+            Nothing yet!
+        </p>
+
+        <button type="button" id="clear-bucket">Clear Bucket List</button>
+
+        <div id="bucket-list" class="destination-container"></div>
+
+    </section>
+    </main>
+
+    <footer>
+        <p>Travel Bucket List!</p>
+    </footer>
+
+</body>
+</html> 
